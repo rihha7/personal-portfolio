@@ -14,13 +14,13 @@ a, button { cursor: pointer; }
 
 .flex { display: flex !important; align-items: center; }
 
-a:not(#contact-link) {
+a:not(#arrow-down):not(#contact-link) {
   border: 1.5px solid;
   display: block; width: fit-content; background-color: white; color: black; font-weight: 900; text-transform: uppercase; padding: 3px 8px 2.5px 8px; border-radius: 3px; user-select: none;
 }
 
-a:hover, a:not(#contact-link):hover { color: white; background-color: black; border: 1.5px solid; font-weight: 600; }
-a:hover > svg { stroke: white; }
+a:not(#arrow-down):not(#contact-link):hover { color: white; background-color: black; border: 1.5px solid; font-weight: 600; }
+a:not(#arrow-down):not(#contact-link):hover > svg { stroke: white; }
 
 .ease-hover { transition: background-color 300ms ease, color 300ms ease, box-shadow 300ms ease, text-shadow 300ms ease; }
 
